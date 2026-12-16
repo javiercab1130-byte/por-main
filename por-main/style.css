@@ -9,9 +9,8 @@
     margin-left: 70px;
 }
 
-
-.tri,.tr2,.tri3{
-  width: 400px;
+.leftleft,.midmid,.rightright{
+    width: 400px;
     border-radius: 10px;
     border-style: solid;
     margin: 0;
@@ -19,16 +18,19 @@
     display: inline-block;
     vertical-align: top;
     margin-left: 70px;
-
-
     filter: blur(5px);
+    transition: filter 0.5s ease;
 
-    transition: filter 0.3s ease;
 }
 
-.tri.hover,.tr2.hover,.tri3.hover{
-  filter: blur(0px);
+.leftleft:hover,.midmid:hover,.rightright:hover{
+
+    filter: blur(0px);
 }
+
+
+
+
 
 .links{
     display: flex;
