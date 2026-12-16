@@ -10,19 +10,15 @@
 }
 
 
-.drawing,
-.mid,
-.leftD {
-    transition: filter 0.3s ease, transform 0.3s ease;
+.tri,.tr2,.tri3{
+    filter: blur(5px);
+
+    transition: filter 0.3s ease;
 }
 
-.drawing:hover,
-.mid:hover,
-.leftD:hover {
-    filter: blur(4px);
-    transform: scale(1.05);
+.tri.hover,.tr2.hover,.tri3.hover{
+  filter: blur(0px);
 }
-
 
 .links{
     display: flex;
