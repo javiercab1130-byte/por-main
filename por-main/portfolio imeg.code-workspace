@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"name": "portfolio imeg",
+			"path": "../../portfolio imeg"
+		},
+		{
+			"name": "por-main",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "por-main"
+	}
+}

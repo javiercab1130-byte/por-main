@@ -1,0 +1,37 @@
+.drawing,.leftD,.mid{
+    width: 400px;
+    border-radius: 10px;
+    border-style: solid;
+    margin: 0;
+    position: static;
+    display: inline-block;
+    vertical-align: top;
+    margin-left: 70px;
+}
+
+
+.drawing,
+.mid,
+.leftD {
+    transition: filter 0.3s ease, transform 0.3s ease;
+}
+
+.drawing:hover,
+.mid:hover,
+.leftD:hover {
+    filter: blur(4px);
+    transform: scale(1.05);
+}
+
+
+.links{
+    display: flex;
+    gap: 10px;          
+    align-items: center;
+    margin-right:250px;
+    margin-top: -90px;
+}
+
+body{
+    border-style: solid;
+}
