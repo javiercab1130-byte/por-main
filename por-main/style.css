@@ -9,6 +9,19 @@
     margin-left: 70px;
 }
 
+body {
+    animation: fadeIn 0.5s ease-in;
+    transition: opacity 0.5s ease-out;
+}
+
+body.fade-out {
+    opacity: 0;
+}
+
+
+
+
+
 .leftleft,.midmid,.rightright{
     width: 400px;
     border-radius: 10px;
